@@ -146,7 +146,7 @@ Calculate your own savings at our Meeting Value Calculator!`;
           <div className="lg:col-span-2">
             <Card className="border-2 border-black shadow-lg">
               <CardHeader className="bg-[#FFDF00] border-b-2 border-black">
-                <CardTitle className="text-black text-xl">Input Parameters</CardTitle>
+                <CardTitle className="text-black text-xl">Merlin Research Agent ROI calculator</CardTitle>
               </CardHeader>
               <CardContent className="p-6 space-y-8">
                 {/* Currency Selection */}
