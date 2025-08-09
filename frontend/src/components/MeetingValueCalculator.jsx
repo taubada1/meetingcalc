@@ -329,8 +329,36 @@ Calculate your own savings at our Meeting Value Calculator!`;
           </div>
         </div>
 
+        {/* CTA Section */}
+        <div className="mt-12 text-center">
+          <div className="bg-[#FFDF00] border-2 border-black rounded-lg p-8 shadow-lg">
+            <h3 className="text-2xl font-bold text-black mb-4">
+              Ready to Start Saving Time?
+            </h3>
+            <p className="text-black mb-6 text-lg">
+              Transform your meetings with Merlin's AI-powered research agent
+            </p>
+            <Button 
+              asChild
+              className="bg-black text-white hover:bg-gray-800 border-2 border-black text-lg px-8 py-3 h-auto"
+            >
+              <a 
+                href="https://app.usemerlin.io" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2"
+              >
+                Sign up for a free trial
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
+            </Button>
+          </div>
+        </div>
+
         {/* Footer Info */}
-        <div className="mt-12 text-center text-gray-600">
+        <div className="mt-8 text-center text-gray-600">
           <p className="text-sm">
             Calculation assumes 18 minutes saved per meeting (from 20 to 2 minutes) × 5 days per week
           </p>
